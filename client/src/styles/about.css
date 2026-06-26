@@ -1,0 +1,73 @@
+.about-page {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* HERO */
+.about-hero-section {
+  padding: 100px 0;
+  background: #0f172a;
+  color: white;
+}
+
+.about-hero-section h1 {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* SECTIONS */
+.about-section {
+  padding: 80px 0;
+}
+
+.bg-light {
+  background: #f8fafc;
+}
+
+/* VALUE SECTION */
+.about-value-section {
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+.value-box {
+  background: #f1f5f9;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.value-box ul {
+  padding-left: 18px;
+}
+
+/* STATS */
+.about-stats-section {
+  padding: 70px 0;
+  background: #071c39;
+  color: white;
+}
+
+.about-stats-section h3 {
+  font-weight: 700;
+}
+
+/* CTA */
+.about-cta {
+  padding: 80px 0;
+  background: #e2e8f0;
+}
+
+.cta-btn {
+  background: #0f172a;
+  color: white;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 30px;
+  margin-top: 15px;
+}

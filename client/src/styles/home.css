@@ -1,0 +1,147 @@
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  min-height: 95vh;
+  background: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d")
+              center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================
+   SEARCH BOX
+========================= */
+
+.search-container {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 10px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* =========================
+   CATEGORY CARD
+========================= */
+
+.category-card {
+  background: #ffffff;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+}
+
+.category-icon {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+/* =========================
+   COMPANY CARD
+========================= */
+
+.company-card {
+  background: #ffffff;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.company-card:hover {
+  transform: translateY(-6px);
+}
+
+.company-logo {
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+}
+
+/* =========================
+   CTA SECTION
+========================= */
+
+.cta {
+  padding: 40px;
+  border-radius: 12px;
+  color: white;
+}
+
+.cta.red {
+  background: #59aee3;
+}
+
+.cta.dark {
+  background: #0f172a;
+}
+
+/* =========================
+   BUTTON THEME
+========================= */
+
+.btn-find {
+  background: #59aee3;
+  border: none;
+  color: white;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-find:hover {
+  background: #3c97d1;
+  transform: translateY(-2px);
+}
+
+.btn-black {
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-black:hover {
+  background: #222;
+}
+
+/* =========================
+   RESPONSIVE FIXES
+========================= */
+
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+    padding: 60px 15px;
+  }
+
+  .display-4 {
+    font-size: 2rem;
+  }
+
+  .search-container {
+    padding: 16px;
+  }
+}

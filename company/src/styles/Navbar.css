@@ -1,0 +1,119 @@
+/* NAVBAR */
+
+.navbar{
+height:70px;
+background:#1e293b;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 30px;
+color:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.2);
+position:relative;
+}
+
+/* TITLE */
+
+.nav-title{
+font-size:20px;
+font-weight:600;
+color:white;
+}
+
+/* SEARCH */
+
+.search-box{
+display:flex;
+align-items:center;
+gap:8px;
+background:#334155;
+padding:8px 12px;
+border-radius:8px;
+width:260px;
+}
+
+.search-box span{
+font-size:14px;
+}
+
+.search-box input{
+border:none;
+outline:none;
+background:transparent;
+color:white;
+width:100%;
+font-size:14px;
+}
+
+/* RIGHT SIDE */
+
+.nav-right{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+/* PROFILE */
+
+.admin-profile{
+display:flex;
+align-items:center;
+gap:10px;
+cursor:pointer;
+position:relative;
+}
+
+.admin-profile img{
+width:35px;
+height:35px;
+border-radius:50%;
+}
+
+.admin-name{
+margin:0;
+font-weight:600;
+color:white;
+}
+
+.admin-role{
+font-size:12px;
+color:#cbd5f5;
+}
+
+/* PROFILE DROPDOWN */
+
+.profile-dropdown{
+position:absolute;
+top:50px;
+right:0;
+width:220px;
+background:white;
+color:black;
+border-radius:8px;
+padding:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+z-index:1000;
+}
+
+.profile-dropdown p{
+font-size:14px;
+margin-bottom:6px;
+}
+
+/* LOGOUT BUTTON */
+
+.logout-btn{
+margin-top:10px;
+width:100%;
+padding:8px;
+background:#0f172a;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+transition:0.2s;
+}
+
+.logout-btn:hover{
+background:#020617;
+}

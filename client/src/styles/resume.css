@@ -1,0 +1,61 @@
+/* ===== RESUME UPLOAD BOX ===== */
+.resume-box {
+  background: #f8fafc;
+  border: 2px dashed #59aee3;
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  transition: 0.3s;
+}
+
+.resume-box:hover {
+  border-color: #3c97d1;
+  background: #f0f9ff;
+}
+
+/* ===== UPLOAD AREA ===== */
+.resume-upload-area {
+  cursor: pointer;
+  font-weight: 500;
+  color: #1e293b;
+  padding: 20px;
+  width: 100%;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.resume-upload-area:hover {
+  background: #e0f2fe;
+}
+
+/* ===== PREVIEW / CURRENT FILE ===== */
+.resume-preview a {
+  color: #3c97d1;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.resume-preview a:hover {
+  text-decoration: underline;
+}
+
+/* ===== UPLOAD BUTTON ===== */
+.auth-submit {
+  background: #59aee3;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.auth-submit:hover {
+  background: #3c97d1;
+  transform: translateY(-1px);
+}
